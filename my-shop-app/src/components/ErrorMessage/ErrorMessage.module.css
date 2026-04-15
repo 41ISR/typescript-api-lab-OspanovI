@@ -1,0 +1,30 @@
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.error h3 {
+  color: #dc2626;
+  margin-bottom: 0.5rem;
+}
+
+.error p {
+  color: #7f1d1d;
+  margin-bottom: 0.5rem;
+}
+
+.error small {
+  display: block;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
